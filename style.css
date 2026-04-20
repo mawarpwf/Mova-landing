@@ -1,0 +1,140 @@
+body {
+    margin:0;
+    font-family:sans-serif;
+}
+
+/* HERO */
+.hero {
+    height:100vh;
+    background:url('assets/banner.jpg') center/cover;
+}
+.overlay {
+    background:rgba(0,0,0,0.7);
+    color:white;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+/* BUTTON */
+.btn {
+    background:gold;
+    padding:15px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    color:black;
+    font-weight:bold;
+}
+
+/* TRUST */
+.trust {
+    text-align:center;
+    padding:30px;
+}
+.brand img {
+    width:70px;
+    margin:10px;
+}
+
+/* SECTION */
+section {
+    padding:50px 20px;
+    text-align:center;
+}
+
+/* PROBLEM */
+.problem ul {
+    list-style:none;
+}
+
+/* BENEFIT */
+.grid {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+}
+
+/* LEVEL */
+.card {
+    display:inline-block;
+    width:250px;
+    margin:10px;
+    padding:20px;
+    background:#f5f5f5;
+    border-radius:10px;
+}
+
+.highlight {
+    border:2px solid orange;
+}
+.premium {
+    border:2px solid gold;
+}
+
+.price {
+    color:green;
+    font-size:22px;
+}
+
+.best {
+    color:red;
+}
+
+/* BONUS */
+.bonus {
+    background:#222;
+    color:white;
+}
+.kode {
+    font-size:40px;
+    color:gold;
+}
+
+/* CTA */
+.cta {
+    background:gold;
+}
+
+/* WHATSAPP FLOAT */
+.wa-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    z-index: 999;
+}
+
+/* NOTIFIKASI */
+.notif {
+    position: fixed;
+    bottom: 90px;
+    left: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    display: none;
+    z-index: 999;
+}
+
+/* COUNTDOWN */
+.countdown {
+    background: #000;
+    color: #fff;
+    text-align: center;
+    padding: 40px;
+}
+
+#timer {
+    font-size: 40px;
+    color: gold;
+}
